@@ -34,8 +34,8 @@ Prometheus is an open-source systems monitoring and alerting toolkit.
 
 <!--lint ignore double-link-->
 
-* [GitHub repository](https://github.com/prometheus/prometheus) ⭐ 68,043 | 🐛 1,180 | 🌐 Go | 📅 2026-11-30 - Prometheus' source code, issues discussion and collaboration.
-* [Official Prometheus demo](https://demo.do.prometheus.io) - Official Prometheus demo site managed by Cloud Alchemy Ansible roles updating daily using configuration from [Prometheus repository](https://github.com/prometheus/demo-site) ⭐ 128 | 🐛 21 | 🌐 HTML | 📅 2026-11-28.
+* [GitHub repository](https://github.com/prometheus/prometheus) ⭐ 68,083 | 🐛 1,172 | 🌐 Go | 📅 2026-12-01 - Prometheus' source code, issues discussion and collaboration.
+* [Official Prometheus demo](https://demo.do.prometheus.io) - Official Prometheus demo site managed by Cloud Alchemy Ansible roles updating daily using configuration from [Prometheus repository](https://github.com/prometheus/demo-site) ⭐ 128 | 🐛 21 | 🌐 HTML | 📅 2026-11-30.
 * [Website](https://prometheus.io/) - Official Prometheus project website.
 * [Documentation](https://prometheus.io/docs/introduction/overview/) - Official Prometheus documentation.
 * [Blog](https://prometheus.io/blog/) - Official Prometheus blog.
@@ -119,10 +119,10 @@ Prometheus is an open-source systems monitoring and alerting toolkit.
 
 ## Deployment tools
 
-* [Prometheus Operator](https://github.com/coreos/prometheus-operator) ⭐ 10,003 | 🐛 259 | 🌐 Go | 📅 2026-11-30 - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes *by CoreOS*.
-* [Click-to-deploy Prometheus](https://github.com/GoogleCloudPlatform/click-to-deploy/tree/master/k8s/prometheus) ⭐ 776 | 🐛 209 | 🌐 Python | 📅 2026-11-27 - Source for Google Click to Deploy Prometheus solutions listed on Google Cloud Marketplace *by GoogleCloudPlatform*.
+* [Prometheus Operator](https://github.com/coreos/prometheus-operator) ⭐ 10,003 | 🐛 261 | 🌐 Go | 📅 2026-12-01 - Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes *by CoreOS*.
+* [Click-to-deploy Prometheus](https://github.com/GoogleCloudPlatform/click-to-deploy/tree/master/k8s/prometheus) ⭐ 775 | 🐛 207 | 🌐 Python | 📅 2026-12-01 - Source for Google Click to Deploy Prometheus solutions listed on Google Cloud Marketplace *by GoogleCloudPlatform*.
 * [Ansible-prometheus](https://github.com/ernestas-poskus/ansible-prometheus) ⭐ 92 | 🐛 1 | 🌐 Ruby | 📅 2021-03-22 - Ansible playbook for installing Prometheus monitoring system, exporters such as: node, snmp, blackbox, thus alert manager and push gateway *by Ernestas Poskus*.
-* [Ansitheus](https://github.com/ntk148v/ansitheus) ⭐ 30 | 🐛 1 | 🌐 Jinja | 📅 2026-11-25 - Ansible playbook to containerize, configure and deploy Prometheus ecosystem *by ntk148v*.
+* [Ansitheus](https://github.com/ntk148v/ansitheus) ⭐ 30 | 🐛 1 | 🌐 Jinja | 📅 2026-11-30 - Ansible playbook to containerize, configure and deploy Prometheus ecosystem *by ntk148v*.
 * [Cloud Alchemy Ansible roles](https://github.com/cloudalchemy) - Ansible roles to manage Prometheus, Alertmanager, Grafana, and common Prometheus exporters.
 
 ## Dashboards
@@ -136,13 +136,13 @@ The lists below contain all the official Prometheus exporters that are maintaine
 
 ### Databases
 
-* [MySQL server exporter](https://github.com/prometheus/mysqld_exporter) ⭐ 2,474 | 🐛 140 | 🌐 Go | 📅 2026-11-28 - The MySQL server exporter periodically scrapes MySQL stats.
-* [Consul exporter](https://github.com/prometheus/consul_exporter) ⭐ 470 | 🐛 43 | 🌐 Go | 📅 2026-11-20 - The exporter for Consul metrics.
-* [Memcached exporter](https://github.com/prometheus/memcached_exporter) ⭐ 209 | 🐛 8 | 🌐 Go | 📅 2026-11-20 - The Memcached exporter periodically scrapes Memcached stats.
+* [MySQL server exporter](https://github.com/prometheus/mysqld_exporter) ⭐ 2,474 | 🐛 123 | 🌐 Go | 📅 2026-12-01 - The MySQL server exporter periodically scrapes MySQL stats.
+* [Consul exporter](https://github.com/prometheus/consul_exporter) ⭐ 470 | 🐛 43 | 🌐 Go | 📅 2026-12-01 - The exporter for Consul metrics.
+* [Memcached exporter](https://github.com/prometheus/memcached_exporter) ⭐ 209 | 🐛 9 | 🌐 Go | 📅 2026-12-01 - The Memcached exporter periodically scrapes Memcached stats.
 
 ### Hardware related
 
-* [Node/system metrics exporter](https://github.com/prometheus/node_exporter) ⭐ 13,987 | 🐛 342 | 🌐 Go | 📅 2026-11-30 - The Node exporter periodically scrapes system stats.
+* [Node/system metrics exporter](https://github.com/prometheus/node_exporter) ⭐ 13,995 | 🐛 346 | 🌐 Go | 📅 2026-12-01 - The Node exporter periodically scrapes system stats.
 
 ### HTTP
 
@@ -150,38 +150,38 @@ The lists below contain all the official Prometheus exporters that are maintaine
 
 ### Other monitoring systems
 
-* [JMX exporter](https://github.com/prometheus/jmx_exporter) ⭐ 3,334 | 🐛 11 | 🌐 Java | 📅 2026-11-30 - The exporter for JMX metrics.
-* [SNMP exporter](https://github.com/prometheus/snmp_exporter) ⭐ 2,205 | 🐛 109 | 🌐 Go | 📅 2026-11-29 - The exporter for SNMP metrics.
-* [StatsD exporter](https://github.com/prometheus/statsd_exporter) ⭐ 988 | 🐛 27 | 🌐 Go | 📅 2026-11-25 - The exporter for StatsD metrics.
+* [JMX exporter](https://github.com/prometheus/jmx_exporter) ⭐ 3,334 | 🐛 12 | 🌐 Java | 📅 2026-12-01 - The exporter for JMX metrics.
+* [SNMP exporter](https://github.com/prometheus/snmp_exporter) ⭐ 2,205 | 🐛 109 | 🌐 Go | 📅 2026-12-01 - The exporter for SNMP metrics.
+* [StatsD exporter](https://github.com/prometheus/statsd_exporter) ⭐ 988 | 🐛 28 | 🌐 Go | 📅 2026-12-01 - The exporter for StatsD metrics.
 * [AWS CloudWatch exporter](https://github.com/prometheus/cloudwatch_exporter) ⭐ 982 | 🐛 74 | 🌐 Java | 📅 2026-11-28 - The exporter for Amazon AWS CloudWatch metrics.
-* [Graphite exporter](https://github.com/prometheus/graphite_exporter) ⭐ 408 | 🐛 25 | 🌐 Go | 📅 2026-11-20 - The exporter for Graphite metrics.
-* [InfluxDB](https://github.com/prometheus/influxdb_exporter) ⭐ 291 | 🐛 8 | 🌐 Go | 📅 2026-11-20 - The exporter for InfluxDB metrics.
-* [Collectd exporter](https://github.com/prometheus/collectd_exporter) ⭐ 269 | 🐛 26 | 🌐 Go | 📅 2026-11-20 - The exporter for Collectd metrics.
+* [Graphite exporter](https://github.com/prometheus/graphite_exporter) ⭐ 408 | 🐛 26 | 🌐 Go | 📅 2026-12-01 - The exporter for Graphite metrics.
+* [InfluxDB](https://github.com/prometheus/influxdb_exporter) ⭐ 291 | 🐛 10 | 🌐 Go | 📅 2026-12-01 - The exporter for InfluxDB metrics.
+* [Collectd exporter](https://github.com/prometheus/collectd_exporter) ⭐ 269 | 🐛 26 | 🌐 Go | 📅 2026-12-01 - The exporter for Collectd metrics.
 
 ### Miscellaneous
 
-* [Blackbox](https://github.com/prometheus/blackbox_exporter) ⭐ 5,973 | 🐛 125 | 🌐 Go | 📅 2026-11-27 - The Blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP.
+* [Blackbox](https://github.com/prometheus/blackbox_exporter) ⭐ 5,975 | 🐛 121 | 🌐 Go | 📅 2026-12-01 - The Blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP.
 
 ## Alertmanager
 
-* [Awesome Prometheus Alerting Rules](https://github.com/samber/awesome-prometheus-alerts) ⭐ 8,275 | 🐛 48 | 🌐 Astro | 📅 2026-11-14 - Awesome List of Prometheus alerting rules.
-* [Karma](https://github.com/prymitive/karma) ⭐ 2,701 | 🐛 42 | 🌐 TypeScript | 📅 2026-11-28 - Alert dashboard for Prometheus Alertmanager.
+* [Awesome Prometheus Alerting Rules](https://github.com/samber/awesome-prometheus-alerts) ⭐ 8,276 | 🐛 36 | 🌐 Astro | 📅 2026-12-01 - Awesome List of Prometheus alerting rules.
+* [Karma](https://github.com/prymitive/karma) ⭐ 2,701 | 🐛 43 | 🌐 TypeScript | 📅 2026-12-01 - Alert dashboard for Prometheus Alertmanager.
 * [Monitoring mixins](https://monitoring.mixins.dev) - Community managed bundles of alerts, recording rules, and Grafana dashboards.
 
 ## Proxies
 
 * [Trickster](https://github.com/tricksterproxy/trickster) ⭐ 2,093 | 🐛 16 | 🌐 Go | 📅 2026-11-17 - HTTP reverse proxy/cache for HTTP applications and a dashboard query accelerator for time series databases.
-* [Promxy](https://github.com/jacksontj/promxy) ⭐ 1,335 | 🐛 20 | 🌐 Go | 📅 2026-11-20 - Deduplicates data from Prometheus HA pairs.
+* [Promxy](https://github.com/jacksontj/promxy) ⭐ 1,335 | 🐛 21 | 🌐 Go | 📅 2026-11-20 - Deduplicates data from Prometheus HA pairs.
 * [Multi-prometheus proxy](https://github.com/matt-deboer/mpp) ⚠️ Archived - Forwards incoming requests to one of a set of multiple Prometheus instances deployed as HA duplicates of each other using a selector strategy.
 * [PromQL Guard](https://github.com/kfdm/promql-guard) ⭐ 26 | 🐛 1 | 🌐 Go | 📅 2022-08-04 - Provides a thin proxy on top of Prometheus, that allows PromQL queries to be inspected and re-written, so that a tenant can only see allowed data, even when using a shared Prometheus server.
 * [exporter\_proxy](https://github.com/mrichar1/exporter_proxy) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2021-09-28 - A tiny, simple pure-python reverse-proxy for Prometheus exporters, with TLS support.
 
 ## High Availability
 
-* [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ⭐ 18,252 | 🐛 792 | 🌐 Go | 📅 2026-11-30 - Cost-effective easy to operate remote storage for Prometheus.
-* [Thanos](https://github.com/thanos-io/thanos) ⭐ 14,297 | 🐛 964 | 🌐 Go | 📅 2026-11-26 - Highly available Prometheus setup with long term storage capabilities.
-* [Cortex](https://github.com/cortexproject/cortex) ⭐ 5,882 | 🐛 286 | 🌐 Go | 📅 2026-11-30 - Horizontally scalable, highly available, multi-tenant, long-term Prometheus.
-* [M3DB](https://github.com/m3db/m3) ⭐ 4,910 | 🐛 176 | 🌐 Go | 📅 2026-11-14 - Scalable long-term remote storage for Prometheus.
+* [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ⭐ 18,271 | 🐛 797 | 🌐 Go | 📅 2026-12-01 - Cost-effective easy to operate remote storage for Prometheus.
+* [Thanos](https://github.com/thanos-io/thanos) ⭐ 14,298 | 🐛 966 | 🌐 Go | 📅 2026-11-26 - Highly available Prometheus setup with long term storage capabilities.
+* [Cortex](https://github.com/cortexproject/cortex) ⭐ 5,884 | 🐛 288 | 🌐 Go | 📅 2026-12-01 - Horizontally scalable, highly available, multi-tenant, long-term Prometheus.
+* [M3DB](https://github.com/m3db/m3) ⭐ 4,909 | 🐛 176 | 🌐 Go | 📅 2026-11-14 - Scalable long-term remote storage for Prometheus.
 
 ## Uncategorized
 
@@ -190,4 +190,4 @@ The lists below contain all the official Prometheus exporters that are maintaine
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
